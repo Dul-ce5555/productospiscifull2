@@ -1,0 +1,483 @@
+[
+  {
+    "nombre": "Cloro hidroall hidrosan penta 1kg",
+    "imagen":"Cloro-hidroall-hidrosan-penta-1kg.jpeg",
+    "categoria":"Cloros"
+  },
+  {
+    "nombre": "Cloro Hidroall penta 2,5kg",
+    "categoria": "Cloros",
+    "imagen":"Cloro-hidrosan-penta-2,5kg.jpeg"
+  },
+  {
+    "nombre": "Cloro hidroall hidrosan penta 1kg",
+    "categoria": "Cloros",
+    "imagen":"Cloro-hidroall-hidrosan-penta-1kg.jpeg"
+  },
+  {
+   "nombre": "Cloro HGO líquido 5lts",
+    "categoria": "Cloros",
+    "imagen":"Cloro-liquido-hgo-5l.png" 
+  },
+  {
+   "nombre": "Cloro HGO Premium 1kg",
+    "categoria": "Cloros",
+    "imagen":"cloro-hgo-premium-1kg.jpeg" 
+  },
+  {
+   "nombre": "Cloro HGO Súper 1kg",
+    "categoria": "Cloros",
+    "imagen":"cloro-super-hgo-1kg.jpeg" 
+  },
+  {
+   "nombre": "Cloro Lunaclor 1kg",
+    "categoria": "Cloros",
+    "imagen":"Cloro Lunaclor 1kg.png" 
+  },
+  {
+   "nombre": "Cloro Lunaclor Penta 4kg",
+    "categoria": "Cloros",
+    "imagen":"Cloro-lunaclor-penta-4kg.png" 
+  },
+   {
+   "nombre": "Cloro Base Base líquido 5lts",
+    "categoria": "Cloros",
+    "imagen":"Cloro-basebase-5L.jpg" 
+  },
+  {
+   "nombre": "Cloro Base Base líquido 10lts",
+    "categoria": "Cloros",
+    "imagen":"Cloro-basebase-10L.jpg" 
+  },
+  {
+   "nombre": "Clarificante HGO 1LT",
+    "categoria": "Clarificantes",
+    "imagen":"clarificante-hgo-1L.jpg" 
+  },
+   {
+   "nombre": "Clarificante Lunaclor 1kg",
+    "categoria": "Clarificantes",
+    "imagen":"Clarificante-lunaclor-1kg.jpeg" 
+  },
+    {
+   "nombre": "Clarificante Hidroall 1lt",
+    "categoria": "Clarificantes",
+    "imagen":"clarificante-hidroall-1L.jpg" 
+  },
+   {
+   "nombre": "Alguicida de Choque HGO 1LT",
+    "categoria": "Alguicidas",
+    "imagen":"alguicida-hgo-1L.jpg" 
+  },
+  {
+   "nombre": "Alguicida de choque Hidroall 1lt",
+    "categoria": "Alguicidas",
+    "imagen":"alguicida-de-choque-hidroall-1L.jpg" 
+  },
+  {
+   "nombre": "Alguicida de choque Lunaclor 1lt",
+    "categoria": "Alguicidas",
+    "imagen":"alguicida-de-choque-lunaclor-1L.jpg" 
+  },
+  {
+   "nombre": "Alguicida de mantenimiento Lunaclor 1lt",
+    "categoria": "Alguicidas",
+    "imagen":"alguicida-de-mantenimiento-lunaclor-1L.jpg" 
+  },
+   {
+   "nombre": "Alguicida de mantenimiento Hidroall 1lt",
+    "categoria": "Alguicidas",
+    "imagen":"alguicida-de-mantenimiento-hidroall-1L.jpg" 
+  },
+  {
+   "nombre": "TOMA DE FONDO ESTANDAR C/TAPA ANTIREMOLINO P/HORM.",
+    "categoria": "Accesorios para piscina",
+    "imagen":"toma-de-fondo-estandar-con-tapa-antiremolino-p-horm.jpg" 
+  },
+  {
+   "nombre": "TOMA DE FONDO ESTANDAR C/TAPA ANTIREMOLINO P/LINER",
+    "categoria": "Accesorios para piscina",
+    "imagen":"toma-de-fondo-estandar-con-tapa-antiremolino-p-horm.jpg" 
+  },
+   {
+   "nombre": "Toma de fondo esquina c/rejilla flexible p/fv ¿",
+    "categoria": "Accesorios para piscina",
+    "imagen":"toma-de-fondo-estandar-con-tapa-antiremolino-p-horm.jpg" 
+  },
+   {
+   "nombre": "Toma de fondo c/rejilla para piscinas olimpicas ¿",
+    "categoria": "Accesorios para piscina",
+    "imagen":"toma-de-fondo-estandar-con-tapa-antiremolino-p-horm.jpg" 
+  },
+   {
+   "nombre": "Skimmer boca chica -20 cm- para hormigon 2t",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Skimer-boca-chica.jpeg" 
+  },
+   {
+   "nombre": "Skimmer boca ancha -38 cm- para hormigon 2t",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Skimer-boca-ancha.jpeg" 
+  },
+  {
+   "nombre": "Cascada aisi arrecife 47 ancho 35cm rm 1 1-2",
+    "categoria": "Cascadas",
+    "imagen":"CASCADA AISI ARRECIFE 47 ANCHO 35CM RM 1 1-2.jpeg"  
+  },
+  {
+   "nombre": "Cascada aisi c 340 - pared ancho 34cm  rm 1 1-2",
+    "categoria": "Cascadas",
+    "imagen":"CASCADA AISI C 340 - PARED ANCHO 34CM  RM 1 1-2.jpeg"  
+  },
+  {
+   "nombre": "Cascada aisi palma 46 ancho 35cm rm 1 1-2",
+    "categoria": "Cascadas",
+    "imagen":"CASCADA AISI PALMA 46 ANCHO 35CM RM 1 1-2.jpeg"  
+  },
+  {
+   "nombre": "Cascada aisi tubular boq. Pl. Pared-fte corto 17cm",
+    "categoria": "Cascadas",
+    "imagen":"CASCADA AISI TUBULAR BOQ. PL. PARED-FTE CORTO 17CM.jpeg"  
+  },
+  {
+   "nombre": "Cascada-aisi-tubular-boq.-pl-pared-fte -argo-43cm",
+    "categoria": "Cascadas",
+    "imagen":"CASCADA-AISI-TUBULAR-BOQ.-PL-PARED-FTE -ARGO-43CM.jpeg"  
+  },
+  {
+   "nombre": "Cascada-cuello de cisne",
+    "categoria": "Cascadas",
+    "imagen":"CASCADA-CUELLO DE CISNE.jpg"  
+  },
+  {
+   "nombre": "Luminarias SUPERLED",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Luminarias SUPERLED.jpeg" 
+  },
+  {
+   "nombre": "Luminarias LUMIPOOL",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Luminarias LUMIPOL.jpeg" 
+  },
+  {
+   "nombre": "Luminarias POWERLED 6W",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Luminarias POWERLED 6W.jpeg" 
+  },
+  {
+   "nombre": "Luminarias POWERLED 9W",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Luminarias POWERLED 9W.jpeg" 
+  },
+   {
+   "nombre": "Luminarias POWERLED 18W",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Luminarias POWERLED 18W.jpeg" 
+  },
+   {
+   "nombre": "Controlador RGB 4AMP con control remoto RF",
+    "categoria": "Accesorios para piscina",
+    "imagen":"CONTROLADOR RGB 4AMP - C-CONTROL REMOTO RF.jpeg" 
+  },
+  {
+   "nombre": "Controlador RGB 72W - start",
+    "categoria": "Accesorios para piscina",
+    "imagen":"CONTROLADOR RGB 72W - START.jpeg" 
+  },
+  {
+   "nombre": "Controlador 90W para luminaria RGB",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Controlador 90W para luminaria RGB.jpeg" 
+  },
+  {
+   "nombre": "Fuente Switching 12V 2A 24W",
+    "categoria": "Accesorios para piscina",
+    "imagen":"FUENTE SWITCHING 12V 2A 24W.jpeg" 
+  },
+  {
+   "nombre": "Fuente de alimentación sellada 200w",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Fuente dde alimentacion sellada 200w.jpeg" 
+  },
+   {
+   "nombre": "Fuente de alimentación sellada 30w",
+    "categoria": "Accesorios para piscina",
+    "imagen":"Fuente dde alimentacion sellada 30w.jpeg" 
+  },
+    {
+   "nombre": "Retorno Orient. Para exterior bco. Pico 19  - rm 1 1-2",
+    "categoria": "Accesorios para piscina",
+    "imagen":"RET. ORIENT. P-EXTERIOR BCO. PICO 19  - RM 1 1-2.jpeg" 
+  },
+  {
+   "nombre": "Retorno. Orient. aro fijo bco. para horm. - RH 1 1-2",
+    "categoria": "Accesorios para piscina",
+    "imagen":"RET. ORIENT. ARO FIJO BCO. P-HORM. - RH 1 1-2.jpeg" 
+  },
+  {
+   "nombre": "Retorno. Orient. aro desmond bco. para horm. - Ø 50 MM ",
+    "categoria": "Accesorios para piscina",
+    "imagen":"RET. ORIENT. ARO DESMONT. BCO. P-HORM - Ø 50 MM.jpg" 
+  },
+   {
+   "nombre": "Retorno. Orient. aro desmond bco. para horm. - rh 1 1-2 ",
+    "categoria": "Accesorios para piscina",
+    "imagen":"RET. ORIENT. ARO DESMONT. BCO. P- HORM - RH 1 1-2.jpeg" 
+  },
+   {
+   "nombre": "Retorno. Orient. para ext adapt. bco. mult .fl. rm 1 1-2 ",
+    "categoria": "Accesorios para piscina",
+    "imagen":"RET. OR. P-EXT. ADAPT. BCO. MULT. FL.  RM 1 1-2.jpeg" 
+  },
+   {
+   "nombre": "Retorno. Orient. aro fijo bco. mult. fl. p-fv ",
+    "categoria": "Accesorios para piscina",
+    "imagen":"RET. OR. ARO FIJO BCO. MULT. FL. P-FV - Ø 50 MM.jpeg" 
+  }, 
+  {
+   "nombre": "Módulo expansor RGB 180W - 12VCC",
+    "categoria": "Accesorios para piscina",
+    "imagen":"MODULO EXPANSOR RGB 180W - 12VCC.jpeg" 
+  },
+  {
+   "nombre": "HIDROMASAJEADOR BCO. - AGUA Ø50 - AIRE Ø20 H°",
+    "categoria": "Accesorios para piscina",
+    "imagen":"HIDROMASAJEADOR BCO. - AGUA Ø50 - AIRE Ø20 H°.jpg" 
+  },
+  {
+   "nombre": "HIDROMASAJEADOR CON ARO VISTA BLANCO PICO Ø19",
+    "categoria": "Accesorios para piscina",
+    "imagen":"HIDROMASAJEADOR CON ARO VISTA BLANCO PICO Ø19.jpeg" 
+  },
+  {
+   "nombre": "Sacahojas Plano con pala ø32",
+    "categoria": "Accesorios para piscina",
+    "imagen":"SACAHOJASPLANO(1).PNG" 
+  },
+  {
+   "nombre": "Sacahojas  con bolsa grande",
+    "categoria": "Accesorios para piscina",
+    "imagen":"SACAHOJASPROFESIONALBOLSAGRANDE.JPG" 
+  },
+  {
+   "nombre": "Sacahojas plano con pala 32mm",
+    "categoria": "Accesorios para piscina",
+    "imagen":"SACAHOJASPLANOCONPALA.png" 
+  },
+  {
+   "nombre": "Sacahojas con bolsa",
+    "categoria": "Accesorios para piscina",
+    "imagen":"sacahojasconbolsa.jpg" 
+  },
+  {
+   "nombre": "Sacahojas con bolsa y refuerzo",
+    "categoria": "Accesorios para piscina",
+    "imagen":"sacaconbolyrefuer.png" 
+  },
+   {
+   "nombre": "Sacahojas reforzado",
+    "categoria": "Accesorios para piscina",
+    "imagen":"sacahoreforzado.jpg" 
+  },
+   {
+   "nombre": "Mango telescópico",
+    "categoria": "Accesorios para piscina",
+    "imagen":"mango telescopico 1.jpg" 
+  },
+  {
+   "nombre": "Mango telescópico",
+    "categoria": "Accesorios para piscina",
+    "imagen":"mango telescopico 2.jpg" 
+  },
+  {
+    "nombre": "HORQUETA C/CLIP P/LF ALUMINIO 35 / 48 CM",
+    "categoria": "Repuestos",
+    "imagen": "horqueta con clip.jpeg"
+  },
+  {
+    "nombre": "SOPORTE HORQUETA C/PERNO P/LF ALUMINIO 35 / 48 CM",
+    "categoria": "Repuestos",
+    "imagen": "232018.png"
+  },
+  {
+    "nombre": "RESORTE AISI Ø 9 MM P/LF ALUMINIO 35 / 48 CM",
+    "categoria": "Repuestos",
+    "imagen": "resorte aisi.jpeg"
+  },
+  {
+    "nombre": "TORNILLO AISI 6 X 1/2",
+    "categoria": "Repuestos",
+    "imagen": "tornillo aisi 6 x12.jpeg"
+  },
+  {
+    "nombre": "TORNILLO TIRAF 3.5 X 1/2 P/SOPORTE RUEDAS P/LF ALUM.",
+    "categoria": "Repuestos",
+    "imagen": "tornillo tirafondo para soporte de ruedas.jpeg"
+  },
+  {
+    "nombre": "RUEDA CON PERNO P/LF ALUMINIO 35 CM",
+    "categoria": "Repuestos",
+    "imagen": "ruedas con perno para lf aluminio 35cm.jpg"
+  },
+  {
+    "nombre": "CEPILLO P/LF ALUMINIO 48 CM C/SOPORTE (SIN TORN.)",
+    "categoria": "Repuestos",
+    "imagen": "cepillo para limpiafondo 48cm.png"
+  },
+  {
+    "nombre": "CEPILLO P/LF ALUMINIO 83 CM C/SOPORTE (SIN TORN.)",
+    "categoria": "Repuestos",
+    "imagen": "cepillo para limpiafondo 48cm.png"
+  },
+  {
+    "nombre": "DEFLECTOR DE GOMA P/LF ALUMINIO 48 CM",
+    "categoria": "Repuestos",
+    "imagen": "deflector de goma para limpiafondo 48 y 83 cm.jpeg"
+  },
+  {
+    "nombre": "DEFLECTOR DE GOMA P/LF ALUMINIO 83 CM",
+    "categoria": "Repuestos",
+    "imagen": "deflector de goma para limpiafondo 48 y 83 cm.jpeg"
+  },
+  {
+    "nombre": "RUEDA CON PERNO P/LF ALUMINIO 48 CM",
+    "categoria": "Repuestos",
+    "imagen": "rueda con perno para limpiafondo 48cm.jpg"
+  },
+  {
+    "nombre": "TORNILLO AISI 5/16 X 2 1/2 P/LF 83 CM",
+    "categoria": "Repuestos",
+    "imagen": "tornillo aisi 5x16.png"
+  },
+  {
+    "nombre": "TORNILLO AISI TIRAF 3/16 X 35 P/FIJAR CEP. LF ALUM",
+    "categoria": "Repuestos",
+    "imagen": "232032.png"
+  },
+  {
+    "nombre": "GANCHO AISI C/ARANDELA PARA FIJACION",
+    "categoria": "Repuestos",
+    "imagen": "gancho aisi con arandela.jpg"
+  },
+  {
+    "nombre": "TORNILLO AISI 8 X 1/2 PARKER CABEZA CRUZ",
+    "categoria": "Repuestos",
+    "imagen": "tornillo aisi 8 x medio.png"
+  },
+  {
+    "nombre": "SOPORTE PARA RUEDAS P/LF ALUMINIO 83 CM",
+    "categoria": "Repuestos",
+    "imagen": "soporte para rueda para limpiafondo 83cm.png"
+  },
+  {
+    "nombre": "PERNO PARA SOPORTE HORQUETA",
+    "categoria": "Repuestos",
+    "imagen": "perno para soporte horqueta.png"
+  },
+  {
+    "nombre": "CUERPO C/CINTILLO DE LF VENTURI",
+    "categoria": "Repuestos",
+    "imagen": "cuerpo con cintillo de limpiafondo venturi.png"
+  },
+  {
+    "nombre": "TAPA DE LF VENTURI C/CONEXION Ø 19",
+    "categoria": "Repuestos",
+    "imagen": "tapa de limpiafondo venturi con conexion.png"
+  },
+  {
+    "nombre": "ESPIGA DE LF VENTURI P/CONEXION MANGUERA 1/2",
+    "categoria": "Repuestos",
+    "imagen": "232042.png"
+  },
+  {
+    "nombre": "CINTILLO P/CUERPO LF VENTURI",
+    "categoria": "Repuestos",
+    "imagen": "232043.png"
+  },
+  {
+    "nombre": "MALLA ATRAPA HOJAS DE LF VENTURI",
+    "categoria": "Repuestos",
+    "imagen": "232044.png"
+  },
+  {
+    "nombre": "MANGO TELESCOPICO ALUMINIO P/LF VENTURI X 1.20 M",
+    "categoria": "Repuestos",
+    "imagen": "232045.png"
+  },
+  {
+    "nombre": "MANGUERA POLIETILENO Ø19 MM X 3 M P/LF VENTURI",
+    "categoria": "Repuestos",
+    "imagen": "232046.png"
+  },
+  {
+    "nombre": "TUERCA AISI 5/16 AUTOFRENANTE P/LF 83 CM",
+    "categoria": "Repuestos",
+    "imagen": ""
+  },
+  {
+    "nombre": "CABEZA DE ASPIRACION PIVOTANTE - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": "232091.png"
+  },
+  {
+    "nombre": "BOQUILLA DE ASPIRACION PLANA Y CEPILLO - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": "232092.png"
+  },
+  {
+    "nombre": "MANGO ALUMINIO 5 SECCIONES - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": ""
+  },
+  {
+    "nombre": "CUERPO PRINCIPAL - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": ""
+  },
+  {
+    "nombre": "SOLAPA DE LA BOQUILLA DE ASPIRACION - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": "232095.png"
+  },
+  {
+    "nombre": "CONTENEDOR TRANSPARENTE - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": "232096.png"
+  },
+  {
+    "nombre": "BOLSA FILTRANTE - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": "232098.png"
+  },
+  {
+    "nombre": "CABLE DE CARGA USB - ZUIPY",
+    "categoria": "Repuestos",
+    "imagen": "232099.png"
+  },
+  {
+    "nombre": "O'RING RETEN P/ ROTOR MV 3 Y 6 VIAS",
+    "categoria": "Repuestos",
+    "imagen": "233000.png"
+  },
+  {
+    "nombre": "ARANDELA TEFLON P/MV 2 VIAS",
+    "categoria": "Repuestos",
+    "imagen": "233001.png"
+  },
+  {
+    "nombre": "ARANDELA AISI P/MV 3 Y 6 VIAS",
+    "categoria": "Repuestos",
+    "imagen": "233002.png"
+  },
+  {
+    "nombre": "ARANDELA PLASTICA P/MV 3 Y 6 VIAS",
+    "categoria": "Repuestos",
+    "imagen": "233003.png"
+  },
+  {
+    "nombre": "O'RING P/VASTAGO DE MV 2 VIAS",
+    "categoria": "Repuestos",
+    "imagen": "233004.png"
+  }
+  
+]
